@@ -48,7 +48,6 @@ Built entirely with **vanilla HTML, CSS, and JavaScript** — no frameworks, no 
 ## 📁 Project Structure
 
 ```
-g2/
 ├── index.html      # Main HTML — all sections & content
 ├── style.css       # Complete light design system & animations
 ├── script.js       # All JS — scroll reveal, skill bars, parallax
