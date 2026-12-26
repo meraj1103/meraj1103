@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/github/followers/meraj1103?label=Follow&style=social" alt="Follow @meraj1103" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/meharaj-ansari-9b915b409/">
+<a href="https://www.linkedin.com/in/meharaj-ansari-971ab8353/">
   <img src="https://img.shields.io/badge/LinkedIn-Meharaj%20Ansari-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
@@ -82,7 +82,7 @@ const meharaj = {
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/meharaj-ansari-9b915b409/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/meharaj-ansari-971ab8353/">LinkedIn</a> ·
   <a href="mailto:ansarimeharaj1132005@email.com">Email</a> ·
   <a href="https://github.com/meraj1103">GitHub</a>
 </p>
