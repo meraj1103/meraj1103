@@ -1,141 +1,88 @@
-# 📄 Meharaj Ansari — Professional Resume / CV Page
+<div align="center">
 
-> A clean, elegant, and fully responsive professional resume website — built to impress recruiters and LinkedIn connections with a premium light-themed design.
+<h1>Meharaj Ansari</h1>
+<p><strong>B.Tech E&amp;TC (2025–2029) · Developer Tools, IDE Extensions &amp; Full-Stack Builder</strong></p>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-3b82f6?style=for-the-badge&logo=vercel)](https://meraj1103.github.io/resume)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meharaj%20Ansari-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/meharaj-ansari-9b915b409/)
-[![GitHub](https://img.shields.io/badge/GitHub-meraj1103-181717?style=for-the-badge&logo=github)](https://github.com/meraj1103)
+<a href="https://github.com/meraj1103?tab=followers">
+  <img src="https://img.shields.io/github/followers/meraj1103?label=Follow&style=social" alt="Follow @meraj1103" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/meharaj-ansari-9b915b409/">
+  <img src="https://img.shields.io/badge/LinkedIn-Meharaj%20Ansari-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://marketplace.visualstudio.com/publishers/keyflow">
+  <img src="https://img.shields.io/badge/VS%20Code%20Marketplace-keyflow-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code Marketplace" />
+</a>
+&nbsp;
+<a href="mailto:ansarimeharaj1132005@email.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
----
-
-## ✨ About This Project
-
-This is my **professional resume website** — a polished, single-page CV designed to be shared on LinkedIn, sent to recruiters, and used as a digital business card. Unlike a plain PDF resume, this page is **interactive, animated, and fully accessible from any device**.
-
-Built entirely with **vanilla HTML, CSS, and JavaScript** — no frameworks, no build tools — it loads instantly and works everywhere. The design uses a **clean white/light minimalist aesthetic** with soft blue accents, smooth scroll animations, and subtle hover interactions that make the content feel alive without being distracting.
-
----
-
-## 🎯 Features
-
-- 🎨 **Premium Light Design** — Clean white background with blue accents, soft gradients, and carefully chosen typography
-- 👤 **Animated Profile Card** — "MA" avatar with rotating dashed ring and 3D parallax tilt on hover
-- 📈 **Animated Skill Progress Bars** — Bars fill smoothly with a custom easing curve when scrolled into view
-- 🎞️ **Scroll Reveal Animations** — Sections fade and slide in as you scroll down the page
-- 🏷️ **Color-Coded Tech Pills** — Each technology is displayed in its own branded color pill
-- 🗂️ **Education Timeline** — Visually structured academic history with current/completed badges
-- 📬 **Contact Form** — With success animation (ready to wire up to any backend or EmailJS)
-- 📱 **Fully Responsive** — Perfectly readable on mobile, tablet, and desktop
-- ⚡ **Zero Dependencies** — Loads instantly, no npm, no webpack, no frameworks
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+### A little more about me
 
-| Technology | Usage |
-|---|---|
-| **HTML5** | Semantic, accessible page structure |
-| **CSS3** | Custom design system, variables, animations |
-| **Vanilla JavaScript** | Scroll reveal, skill bars, parallax, form handling |
-| **Google Fonts** | Inter (body) + Playfair Display (headings) |
-| **IntersectionObserver API** | Scroll-triggered animations |
-| **CSS Custom Properties** | Full design token system |
-
-> **Zero dependencies. Zero frameworks. Zero build tools.** Just open `index.html` and it works.
-
----
-
-## 📁 Project Structure
-
-```
-├── index.html      # Main HTML — all sections & content
-├── style.css       # Complete light design system & animations
-├── script.js       # All JS — scroll reveal, skill bars, parallax
-└── README.md       # You are here
+```ts
+const meharaj = {
+  code: ["TypeScript", "JavaScript", "Java", "Python", "HTML", "CSS"],
+  education: "B.Tech E&TC — D.Y. Patil School of Engineering & Management (2025–2029)",
+  askMeAbout: ["VS Code extensions", "AI routing", "web dev", "real-time apps", "Firebase"],
+  technologies: {
+    frontEnd: ["React", "HTML5", "CSS3", "Vanilla JS"],
+    backEnd: ["Node.js", "WebSockets", "REST APIs", "Firebase"],
+    tooling: ["VS Code API", "esbuild", "Git", "GitHub Actions", "CI/CD"],
+  },
+  extensions: {
+    keyflow: "Multi-provider AI router & autoswitch failover for VS Code & Antigravity",
+    vibeTogether: "Peer-hosted, zero-time-limit live collaborative coding with OT sync",
+  },
+};
 ```
 
 ---
 
-## 📋 Sections
+### Featured Projects
 
-| Section | Description |
-|---|---|
-| **Hero** | Name, role, bio, CTA buttons, animated profile card |
-| **Education** | D.Y. Patil B.Tech E&TC 2025–2029 timeline |
-| **Skills** | Languages with progress bars + framework/tool pills |
-| **Projects** | CampusConnect & Sahaya with live demo + code links |
-| **Certifications** | Achievement cards (ready to fill in) |
-| **Contact** | Email, LinkedIn, GitHub + contact form |
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **KeyFlow** | Multi-provider AI router & live autoswitch failover for VS Code, Antigravity, Cursor, Windsurf & VSCodium | TypeScript · VS Code API | [GitHub](https://github.com/meraj1103/KeyFlow) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=keyflow.keyflow-router) |
+| **VibeTogether** | Zero-time-limit, peer-hosted live collaborative coding with real-time OT sync, cursors & chat | TypeScript · WebSockets | [GitHub](https://github.com/meraj1103/Vibe-together) |
+| **CampusConnect** | Campus social & community platform for students to connect, collaborate, and discover events | HTML/CSS · Node.js · Firebase · Java | [Live Demo](https://campusconnect-c27.web.app/) |
+| **Sahaya** | Civic complaint & citizen services platform to report and track local issues | React · Node.js · Firebase · Java | [Live Demo](https://sahaya-c27.web.app/) |
 
 ---
 
-## 🎓 Education
+### Programming Languages & Tools
 
-**B.Tech — Electronics & Telecommunication Engineering**
-D.Y. Patil School of Engineering & Management · *2025 – 2029*
-
----
-
-## 🔗 Featured Projects
-
-### 🎓 CampusConnect
-A vibrant campus social & community platform for students to connect, collaborate, and discover events.
-- **Live:** [campusconnect-c27.web.app](https://campusconnect-c27.web.app/)
-- **Stack:** HTML/CSS · Node.js · Firebase · Java
-
-### 🤝 Sahaya
-A civic complaint & citizen services platform empowering people to report and track local issues.
-- **Live:** [sahaya-c27.web.app](https://sahaya-c27.web.app/)
-- **Stack:** React · HTML/CSS · Node.js · Firebase · Java
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code API" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
 ---
 
-## 📦 Getting Started
+### GitHub Stats
 
-No installation needed. Clone and open:
-
-```bash
-git clone https://github.com/meraj1103/resume.git
-cd resume
-# Open index.html directly in your browser
-```
-
-Or serve it locally:
-
-```bash
-python -m http.server 8080
-# Visit http://localhost:8080
-```
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=meraj1103&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Meharaj's GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meraj1103&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+</div>
 
 ---
 
-## 🛠️ Customization Guide
-
-| What to change | Where to find it |
-|---|---|
-| Your name, bio, role | `index.html` → Hero section |
-| Education details | `index.html` → Education section |
-| Skill levels (%) | `index.html` → `data-w="XX"` attributes |
-| Certifications | `index.html` → Certifications section |
-| Color theme | `style.css` → `:root` CSS variables |
-| Accent color | Change `--blue: #3b82f6` in `style.css` |
-
----
-
-## 📬 Contact
-
-| Platform | Link |
-|---|---|
-| 📧 Email | [ansarimeharaj1132005@email.com](mailto:ansarimeharaj1132005@email.com) |
-| 💼 LinkedIn | [linkedin.com/in/meharaj-ansari](https://www.linkedin.com/in/meharaj-ansari-9b915b409/) |
-| 🐙 GitHub | [github.com/meraj1103](https://github.com/meraj1103) |
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-<p align="center">Built with ❤️ and lots of ☕ by <strong>Meharaj Ansari</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/meharaj-ansari-9b915b409/">LinkedIn</a> ·
+  <a href="mailto:ansarimeharaj1132005@email.com">Email</a> ·
+  <a href="https://github.com/meraj1103">GitHub</a>
+</p>
