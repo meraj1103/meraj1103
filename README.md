@@ -71,12 +71,13 @@ const meharaj = {
 
 ---
 
-### GitHub Stats
+### Live Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meraj1103&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Meharaj's GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meraj1103&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/meraj1103?style=for-the-badge&logo=github&label=Followers&color=24292e" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/meraj1103?style=for-the-badge&logo=github&label=Stars&color=e3b341&affiliations=OWNER" alt="Total Stars" />
+  <img src="https://img.shields.io/visual-studio-marketplace/i/keyflow.keyflow-router?style=for-the-badge&logo=visual-studio-code&label=KeyFlow%20Installs&color=007ACC" alt="KeyFlow Installs" />
+  <img src="https://img.shields.io/visual-studio-marketplace/v/keyflow.keyflow-router?style=for-the-badge&logo=visual-studio-code&label=KeyFlow%20Version&color=2da44e" alt="KeyFlow Version" />
 </div>
 
 ---
